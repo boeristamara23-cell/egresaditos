@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Egresaditos 2026 | TAVI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:Poppins;
+background:white;
+text-align:center;
+overflow-x:hidden;
+position:relative;
+}
+
+/* HERO */
+
+.hero{
+background:#EAF6FF;
+padding:40px 20px 60px 20px;
+}
+
+/* DOODLES */
+
+.doodle{
+position:absolute;
+opacity:0.35;
+animation:flotar 6s ease-in-out infinite;
+}
+
+@keyframes flotar{
+0%{transform:translateY(0)}
+50%{transform:translateY(-12px)}
+100%{transform:translateY(0)}
+}
+
+.negro{color:#000;}
+.gris{color:#777;}
+
+.peq{font-size:18px;}
+.med{font-size:28px;}
+.grande{font-size:40px;}
+
+/* HEADER */
+
+.header{
+padding:40px 0 10px 0;
+}
+
+.logo{
+width:380px;
+max-width:90%;
+}
+
+.instagram{
+font-size:15px;
+margin-top:8px;
+color:#555;
+}
+
+/* HERO IMAGE */
+
+.egresaditos{
+width:90%;
+max-width:420px;
+opacity:0;
+transform:translateY(40px);
+animation:aparecer 1s ease forwards;
+animation-delay:0.3s;
+}
+
+@keyframes aparecer{
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.frase{
+font-size:20px;
+margin-top:15px;
+color:#444;
+}
+
+/* DISEÑOS SLIDER */
+
+.slider{
+display:flex;
+overflow-x:auto;
+gap:20px;
+padding:35px 20px;
+scroll-snap-type:x mandatory;
+}
+
+.card{
+min-width:190px;
+background:white;
+border-radius:14px;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+padding:12px;
+scroll-snap-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* TEXTO */
+
+.texto{
+padding:30px;
+font-size:17px;
+color:#444;
+line-height:1.5;
+}
+
+/* TRABAJOS */
+
+.trabajos{
+padding:40px 20px;
+}
+
+.slider-trabajos{
+display:flex;
+overflow-x:auto;
+gap:15px;
+padding:25px;
+}
+
+.slider-trabajos img{
+width:220px;
+border-radius:12px;
+cursor:pointer;
+}
+
+/* VISOR */
+
+.viewer{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+display:flex;
+align-items:center;
+justify-content:center;
+opacity:0;
+pointer-events:none;
+transition:0.3s;
+}
+
+.viewer img{
+max-width:90%;
+max-height:85%;
+border-radius:10px;
+}
+
+.viewer.active{
+opacity:1;
+pointer-events:auto;
+}
+
+/* CONTACTO */
+
+.contacto{
+padding:60px 20px;
+}
+
+.boton{
+display:inline-block;
+margin-top:20px;
+padding:14px 30px;
+background:#ff6fa5;
+color:white;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* SCROLL */
+
+.reveal{
+opacity:0;
+transform:translateY(40px);
+transition:0.6s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- DOODLES -->
+
+<div class="doodle negro grande" style="top:80px;left:5%;">⭐</div>
+<div class="doodle gris med" style="top:150px;right:8%;">✦</div>
+<div class="doodle negro peq" style="top:260px;left:15%;">•</div>
+<div class="doodle gris med" style="top:340px;right:20%;">✧</div>
+<div class="doodle negro med" style="top:480px;left:6%;">⭐</div>
+<div class="doodle gris peq" style="top:600px;right:10%;">•</div>
+<div class="doodle negro grande" style="top:720px;left:18%;">✦</div>
+<div class="doodle gris med" style="top:860px;right:6%;">✧</div>
+<div class="doodle negro peq" style="top:980px;left:10%;">•</div>
+<div class="doodle gris med" style="top:1100px;right:15%;">⭐</div>
+
+<!-- HEADER -->
+
+<div class="header">
+
+<img src="logo.png" class="logo">
+
+<div class="instagram">
+Instagram: @tavi.disenos
+</div>
+
+</div>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<img src="egresaditos2026.png" class="egresaditos">
+
+<p class="frase">
+Hoy egresaditos, mañana primer grado 🎓
+</p>
+
+</div>
+
+<!-- DISEÑOS -->
+
+<div class="reveal">
+
+<h2>Ejemplos de diseños</h2>
+
+<div class="slider">
+
+<div class="card"><img src="globo.png" onclick="abrir(0)"></div>
+<div class="card"><img src="tren.png" onclick="abrir(1)"></div>
+<div class="card"><img src="colectivo.png" onclick="abrir(2)"></div>
+<div class="card"><img src="pintura.png" onclick="abrir(3)"></div>
+<div class="card"><img src="globos.png" onclick="abrir(4)"></div>
+<div class="card"><img src="dino.png" onclick="abrir(5)"></div>
+<div class="card"><img src="dino2.png" onclick="abrir(6)"></div>
+
+</div>
+
+</div>
+
+<!-- TEXTO -->
+
+<div class="texto reveal">
+
+Los diseños pueden personalizarse según la salita;  
+o crearse desde cero.
+
+<br><br>
+
+Pueden elegirse los colores de remeras,  
+mangas y combinaciones ✨
+
+</div>
+
+<!-- TRABAJOS -->
+
+<div class="trabajos reveal">
+
+<h2>Remeras realizadas para jardines de la zona 🎓</h2>
+
+<div class="slider-trabajos">
+
+<img src="1.jpg" onclick="abrir(7)">
+<img src="2.jpg" onclick="abrir(8)">
+<img src="3.jpg" onclick="abrir(9)">
+<img src="4.jpg" onclick="abrir(10)">
+<img src="5.jpg" onclick="abrir(11)">
+<img src="6.jpg" onclick="abrir(12)">
+
+</div>
+
+</div>
+
+<!-- CONTACTO -->
+
+<div class="contacto reveal">
+
+<h2>¿Querés las remeras para tu salita?</h2>
+
+<a href="https://wa.me/5493533514300" class="boton">
+Consultar por WhatsApp
+</a>
+
+</div>
+
+<!-- VISOR -->
+
+<div class="viewer" id="viewer">
+<img id="imgGrande">
+</div>
+
+<script>
+
+let imagenes=[
+"globo.png",
+"tren.png",
+"colectivo.png",
+"pintura.png",
+"globos.png",
+"dino.png",
+"dino2.png",
+"1.jpg",
+"2.jpg",
+"3.jpg",
+"4.jpg",
+"5.jpg",
+"6.jpg"
+]
+
+let actual=0
+
+function abrir(i){
+
+actual=i
+
+document.getElementById("imgGrande").src=imagenes[i]
+
+document.getElementById("viewer").classList.add("active")
+
+}
+
+document.getElementById("viewer").addEventListener("click",function(){
+
+this.classList.remove("active")
+
+})
+
+let startX=0
+
+document.getElementById("viewer").addEventListener("touchstart",e=>{
+startX=e.touches[0].clientX
+})
+
+document.getElementById("viewer").addEventListener("touchend",e=>{
+
+let endX=e.changedTouches[0].clientX
+
+if(endX < startX-50){
+
+actual++
+
+if(actual>=imagenes.length)actual=0
+
+document.getElementById("imgGrande").src=imagenes[actual]
+
+}
+
+if(endX > startX+50){
+
+actual--
+
+if(actual<0)actual=imagenes.length-1
+
+document.getElementById("imgGrande").src=imagenes[actual]
+
+}
+
+})
+
+function reveal(){
+
+var reveals=document.querySelectorAll(".reveal")
+
+for(var i=0;i<reveals.length;i++){
+
+var windowHeight=window.innerHeight
+var elementTop=reveals[i].getBoundingClientRect().top
+var elementVisible=150
+
+if(elementTop < windowHeight - elementVisible){
+
+reveals[i].classList.add("active")
+
+}
+
+}
+
+}
+
+window.addEventListener("scroll", reveal)
+
+</script>
+
+</body>
+
+</html>
